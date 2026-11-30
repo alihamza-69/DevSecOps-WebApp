@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-container">
+    <header class="app-header">
+      <h1>Student Task Manager</h1>
+      <p class="subtitle">Organize your coursework, labs, and deadlines</p>
+    </header>
+
+    <section class="task-input-section" aria-label="Add a new task">
+      <form id="task-form" class="task-form">
+        <label for="task-input" class="visually-hidden">Task description</label>
+        <input
+          type="text"
+          id="task-input"
+          class="task-input"
+          placeholder="Enter a new study or lab task..."
+          maxlength="120"
+          required
+        >
+        <button type="submit" class="btn-add">Add Task</button>
+      </form>
+      <p id="form-error" class="form-error" role="alert" aria-live="polite"></p>
+    </section>
+
+    <section class="task-summary" aria-label="Task statistics">
+      <span>Total: <strong id="total-count">0</strong></span>
+      <span>Completed: <strong id="completed-count">0</strong></span>
+      <span>Pending: <strong id="pending-count">0</strong></span>
+    </section>
+
+    <section class="task-list-section" aria-label="Task list">
+      <ul id="task-list" class="task-list"></ul>
+      <p id="empty-state" class="empty-state">No tasks yet. Add your first task above!</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
